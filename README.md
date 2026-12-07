@@ -2,7 +2,7 @@
 
 Full-stack developer in Burlington, Vermont. I build and run production web apps on **Next.js**, **TypeScript**, and **Postgres**: the auth, payments, and data models underneath, not just the UI.
 
-I'm looking for a full-stack or backend role in Burlington, VT, in person or hybrid. Right now I'm a network technician at the University of Vermont, and I run **Aaron Perkel LLC**, building software for small businesses and nonprofits. B.S. in Computer Science from UVM, finished in three years.
+Right now I'm a network technician at the University of Vermont, and I run **Aaron Perkel LLC**, building software for small businesses and nonprofits. B.S. in Computer Science from UVM, finished in three years.
 
 ## Featured work
 
